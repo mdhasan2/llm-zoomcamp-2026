@@ -1,0 +1,7 @@
+.env
+.venv
+fac.db*
+*.db
+*.db-shm
+*.db-wal
+
